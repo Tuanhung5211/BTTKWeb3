@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đăng nhập</title>
+  <link rel="stylesheet" href="6551071040_BTTKWeb_Cau7.css">
+</head>
+<body>
+  <div class="login-box">
+    <h2>Đăng nhập</h2>
+    <form onsubmit="return login(event)">
+      <table>
+        <tr>
+          <td>Mã người dùng:</td>
+          <td><input type="text" id="username" required></td>
+        </tr>
+        <tr>
+          <td>Mật khẩu:</td>
+          <td><input type="password" id="password" required></td>
+        </tr>
+        <tr>
+          <td colspan="2" style="text-align:center;">
+            <input type="submit" value="Đồng ý">
+          </td>
+        </tr>
+      </table>
+    </form>
+    <div class="result" id="result"></div>
+  </div>
+  
+  <script src="6551071040_BTTKWeb_Cau7.js"></script>
+</body>
+</html>

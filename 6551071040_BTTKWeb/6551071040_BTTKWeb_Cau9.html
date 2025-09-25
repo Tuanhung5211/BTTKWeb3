@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đăng ký du lịch</title>
+  <link rel="stylesheet" href="6551071040_BTTKWeb_Cau9.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Đăng ký du lịch</h2>
+    <form id="travelForm">
+      <table>
+        <tr>
+          <td class="label">Họ và tên</td>
+          <td><input type="text" required></td>
+        </tr>
+        <tr>
+          <td class="label">Địa chỉ</td>
+          <td><input type="text" required></td>
+        </tr>
+        <tr>
+          <td class="label">Điện thoại</td>
+          <td><input type="text" required></td>
+        </tr>
+        <tr>
+          <td class="label">Khách Việt Nam</td>
+          <td><input type="checkbox" checked></td>
+        </tr>
+        <tr>
+          <td class="label">Chọn tour</td>
+          <td>
+            <select>
+              <option>Buôn mê thuột - Gia lai - Kontum</option>
+              <option>Hà Nội - Hạ Long - Ninh Bình</option>
+              <option>Đà Nẵng - Hội An - Huế</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td class="label">Phương tiện</td>
+          <td>
+            <input type="radio" name="vehicle" checked> Máy bay
+            <input type="radio" name="vehicle"> Xe ô tô
+          </td>
+        </tr>
+        <tr>
+          <td class="label">Số lượng đoàn khách</td>
+          <td>
+            Người lớn: <input type="number" min="0" value="1" class="no-spinner">
+            Trẻ em: <input type="number" min="0" value="0" class="no-spinner">
+          </td>
+        </tr>
+        <tr>
+          <td class="label">Ghi chú thêm</td>
+          <td><textarea rows="3"></textarea></td>
+        </tr>
+      </table>
+      <div class="submit-btn">
+        <input type="submit" value="Đồng ý">
+      </div>
+      <div class="success" id="successMessage">Bạn đã đăng ký thành công!!!</div>
+    </form>
+  </div>
+
+  <script src="6551071040_BTTKWeb_Cau9.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+#id001 {
+    color: darkgreen;
+    text-align: center;
+}
+
+#id002 {
+    color: darkblue;
+}
+
+#id003 {
+    background-color: lightpink;
+    color: palevioletred;
+    text-align: center;
+}
+
+#id004 {
+    color: darkblue;
+    text-align: center;
+}
+
+#id005 {
+    color: pink;
+    text-align: center;
+}
+
+#id006 {
+    color: green;
+    text-align: center;
+}
+
+#id004, #id005, #id006 {
+    margin: 0;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background: gray;
+    width: 100px;
+    margin: 16px auto;
+    color: darkblue;
+}
+
+.content {
+    background-color: lightgoldenrodyellow;
+}

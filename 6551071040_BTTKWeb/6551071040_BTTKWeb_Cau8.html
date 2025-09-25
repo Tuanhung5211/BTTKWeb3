@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Phiếu đăng ký khuyến mãi</title>
+  <link rel="stylesheet" href="6551071040_BTTKWeb_Cau8.css"> 
+</head>
+<body>
+  <div class="form-container">
+    <h2>Phiếu đăng ký tham gia chương trình khuyến mãi</h2>
+    <form id="promoForm">
+      <table>
+        <tr>
+          <td class="label">Họ và tên</td>
+          <td><input type="text"></td>
+        </tr>
+        <tr>
+          <td class="label">Địa chỉ</td>
+          <td><input type="text"></td>
+        </tr>
+        <tr>
+          <td class="label">Điện thoại</td>
+          <td><input type="text"></td>
+        </tr>
+        <tr>
+          <td class="label">Phái</td>
+          <td>
+            <input type="radio" name="gender"> Nam
+            <input type="radio" name="gender" checked> Nữ
+          </td>
+        </tr>
+        <tr>
+          <td class="label">Nghề nghiệp</td>
+          <td>
+            <select>
+              <option>Giáo viên</option>
+              <option>Sinh viên</option>
+              <option>Kỹ sư</option>
+              <option>Khác</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td class="label">Chọn sản phẩm tham gia</td>
+          <td>
+            <select multiple>
+              <option>Kem đánh răng</option>
+              <option>Bột giặt</option>
+              <option selected>Dầu gội đầu</option>
+              <option>Sữa tắm</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td class="label">Số người dự đoán tham gia</td>
+          <td><input type="text"></td>
+        </tr>
+      </table>
+      <div class="submit-btn">
+        <input type="submit" value="Đồng ý">
+      </div>
+      <div class="success" id="successMessage">Bạn đã đăng ký thành công!!!</div>
+    </form>
+  </div>
+
+  <script src="6551071040_BTTKWeb_Cau8.js"></script> 
+</body>
+</html>

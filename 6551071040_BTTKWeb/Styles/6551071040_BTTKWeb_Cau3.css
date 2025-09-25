@@ -1,0 +1,28 @@
+h1 {
+    color: red;
+    text-align: center;
+}
+
+.section {
+    color: blue;
+    margin: 10px 0;
+}
+
+.title {
+    color: darkorange;
+    font-weight: bold;
+}
+
+.number {
+    color: blue;
+}
+
+ol {
+    margin-left: 25px;
+    color: blue;
+}
+
+.contact {
+    color: blue;
+    margin-top: 20px;
+}

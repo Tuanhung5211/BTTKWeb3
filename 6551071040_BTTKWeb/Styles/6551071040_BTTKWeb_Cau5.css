@@ -1,0 +1,31 @@
+table {
+    border-collapse: collapse; 
+    margin: auto;               
+    width: 60%;                 
+    text-align: center;
+    border: 1px solid lightcoral;
+}
+
+th, td {
+    border: 1px solid lightcoral;
+    padding: 8px;
+}
+
+#id001 {
+    text-align: left;
+}
+
+.box {
+    background-color: red;
+    color: white;
+}
+
+#id002 {
+    color: red;
+    text-align: center;
+}
+
+#id003 {
+    color: lightcoral;
+    font-weight: bold;
+}
